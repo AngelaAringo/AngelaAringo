@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+### Cytometry in R - Starter questions
+- My favourite fluorophore: R718
+- Previous coding experience: calling IT
+- What do you hope to gain from this course: the basic of coding by matching the FLOWSOM clusters to their likely cell type
